@@ -1,0 +1,146 @@
+{
+	"id": "7129a7ef-7ae5-423f-9542-7ac2445f1aea",
+	"name": "User Flow Automation",
+	"timestamp": "2026-03-04T18:15:39.129Z",
+	"collection_id": "52881106-22e0171d-9f93-4b64-b8c3-7964c4189746",
+	"folder_id": 0,
+	"environment_id": "52881106-2164ad03-0296-4bf7-9025-54ccfe3bb1f6",
+	"totalPass": 4,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-03-04T18:15:37.660Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "9700a543-d1bb-4eac-b2fd-ebb1331bf77b",
+			"name": "Login (extract token)",
+			"url": "https://reqres.in/api/login",
+			"time": 301,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Response has 'token' property": true
+			},
+			"testPassFailCounts": {
+				"Response has 'token' property": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				301
+			],
+			"allTests": [
+				{
+					"Response has 'token' property": true
+				}
+			]
+		},
+		{
+			"id": "e76236b8-9b95-40a4-82e7-7bc94a01bcfc",
+			"name": "Create User",
+			"url": "https://reqres.in/api/users",
+			"time": 72,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Response is valid JSON and contains 'id'": true
+			},
+			"testPassFailCounts": {
+				"Response is valid JSON and contains 'id'": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				72
+			],
+			"allTests": [
+				{
+					"Response is valid JSON and contains 'id'": true
+				}
+			]
+		},
+		{
+			"id": "904316fb-3322-4986-b864-2c917696959d",
+			"name": "Update User",
+			"url": "https://reqres.in/api/users/824",
+			"time": 158,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				158
+			],
+			"allTests": [
+				{
+					"Status code is 200": true
+				}
+			]
+		},
+		{
+			"id": "c12d2c27-8251-4c19-a48a-931d3087f6dd",
+			"name": "Delete User",
+			"url": "https://reqres.in/api/users/824",
+			"time": 87,
+			"responseCode": {
+				"code": 204,
+				"name": "No Content"
+			},
+			"tests": {
+				"Status code is 204": true
+			},
+			"testPassFailCounts": {
+				"Status code is 204": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				87
+			],
+			"allTests": [
+				{
+					"Status code is 204": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 618,
+	"collection": {
+		"requests": [
+			{
+				"id": "9700a543-d1bb-4eac-b2fd-ebb1331bf77b",
+				"method": "POST"
+			},
+			{
+				"id": "e76236b8-9b95-40a4-82e7-7bc94a01bcfc",
+				"method": "POST"
+			},
+			{
+				"id": "904316fb-3322-4986-b864-2c917696959d",
+				"method": "PUT"
+			},
+			{
+				"id": "c12d2c27-8251-4c19-a48a-931d3087f6dd",
+				"method": "DELETE"
+			}
+		]
+	}
+}
